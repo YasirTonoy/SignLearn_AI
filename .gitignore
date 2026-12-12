@@ -1,0 +1,22 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large MediaPipe task binaries & trained model artifacts
+models/*.task
+models/*.pkl
+models/model_metadata.json
+
+# Raw/processed datasets & generated outputs
+dataset/raw/*
+dataset/processed/*
+outputs/reports/*.csv
+outputs/screenshots/*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

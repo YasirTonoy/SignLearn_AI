@@ -1,0 +1,143 @@
+{
+  "language": "BdSL + ASL (Bangla & English)",
+  "note": "Bilingual Bangla and English sign meanings. Validate signs with trusted BdSL/ASL sources when adding custom lessons.",
+  "meanings": {
+    "HELLO": {
+      "en": "Hello / Five / Stop",
+      "bn": "হ্যালো / পাঁচ / থামুন"
+    },
+    "YES": {
+      "en": "Yes / Good",
+      "bn": "হ্যাঁ / ভালো"
+    },
+    "NO": {
+      "en": "No / Bad",
+      "bn": "না / খারাপ"
+    },
+    "PEACE": {
+      "en": "Peace / Two",
+      "bn": "শান্তি / দুই"
+    },
+    "TOGETHER": {
+      "en": "Together / Letter U",
+      "bn": "একসাথে / অক্ষর U"
+    },
+    "ONE": {
+      "en": "One / Look",
+      "bn": "এক / দেখুন"
+    },
+    "THREE": {
+      "en": "Three / Number 3",
+      "bn": "তিন / সংখ্যা ৩"
+    },
+    "WATER": {
+      "en": "Water / Letter W",
+      "bn": "পানি / অক্ষর W"
+    },
+    "FOUR": {
+      "en": "Four / Number 4",
+      "bn": "চার / সংখ্যা ৪"
+    },
+    "WAIT": {
+      "en": "Wait / Hold",
+      "bn": "অপেক্ষা করুন"
+    },
+    "OK": {
+      "en": "OK / Fine",
+      "bn": "ঠিক আছে / ভালো"
+    },
+    "PINCH": {
+      "en": "Small / Little",
+      "bn": "অল্প / একটু"
+    },
+    "CALL_ME": {
+      "en": "Call Me / Same",
+      "bn": "কল করুন / একই"
+    },
+    "I_LOVE_YOU": {
+      "en": "I Love You",
+      "bn": "আমি তোমাকে ভালোবাসি"
+    },
+    "STRONG": {
+      "en": "Strong / Courage",
+      "bn": "শক্তি / সাহস"
+    },
+    "L_SIGN": {
+      "en": "Letter L / Left",
+      "bn": "অক্ষর L / বামে"
+    },
+    "ME_I": {
+      "en": "I / Me (Letter I)",
+      "bn": "আমি (অক্ষর I)"
+    },
+    "THANK_YOU": {
+      "en": "Thank you",
+      "bn": "ধন্যবাদ"
+    },
+    "PLEASE": {
+      "en": "Please",
+      "bn": "দয়া করে"
+    },
+    "SORRY": {
+      "en": "Sorry",
+      "bn": "দুঃখিত"
+    },
+    "HELP": {
+      "en": "Help",
+      "bn": "সাহায্য করুন"
+    },
+    "WAVE_HELLO": {
+      "en": "Hello / Goodbye",
+      "bn": "হ্যালো / বিদায়"
+    },
+    "COME_HERE": {
+      "en": "Come here",
+      "bn": "এদিকে আসুন"
+    },
+    "STOP_SHAKING": {
+      "en": "No / Never",
+      "bn": "না / কখনো না"
+    },
+    "GOOD": {
+      "en": "Good",
+      "bn": "ভালো"
+    },
+    "BAD": {
+      "en": "Bad",
+      "bn": "খারাপ"
+    },
+    "LOVE": {
+      "en": "Love",
+      "bn": "ভালোবাসা"
+    },
+    "Open_Palm": {
+      "en": "Hello / Stop",
+      "bn": "হ্যালো / থামুন"
+    },
+    "Thumb_Up": {
+      "en": "Yes / Good",
+      "bn": "হ্যাঁ / ভালো"
+    },
+    "Thumb_Down": {
+      "en": "No / Bad",
+      "bn": "না / খারাপ"
+    },
+    "Victory": {
+      "en": "Peace / Two",
+      "bn": "শান্তি / দুই"
+    },
+    "Pointing_Up": {
+      "en": "Look / One",
+      "bn": "দেখুন / এক"
+    },
+    "Closed_Fist": {
+      "en": "Wait / Hold",
+      "bn": "অপেক্ষা করুন"
+    },
+    "ILoveYou": {
+      "en": "I Love You",
+      "bn": "আমি তোমাকে ভালোবাসি"
+    }
+  },
+  "lessons": []
+}
